@@ -1,0 +1,12 @@
+{
+    "nome": "Demolidor",
+    "idade": 40,
+    "email": "mattmurdock@firma.com",
+    "telefone": ["42 2226667777", "42 222333444"],
+    "endereco": {
+        "rua": "R. Joseph Climber",
+        "numero": 1931,
+        "apartamento": true,
+        "complemento": "ap 1931"
+    }
+}
