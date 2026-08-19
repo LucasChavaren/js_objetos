@@ -1,5 +1,5 @@
 const livros = require('./listaLivros');
-const troca = require('./troca');
+const troca = require('../../troca');
 
 
 function insertionSort(lista){
