@@ -1,4 +1,4 @@
-const listaLivros = require('./arrays');
+const listaLivros = require('./aula3/arrays');
 
 function mergeSort(arrays){
 
@@ -31,4 +31,4 @@ function ordena(parte1, parte2){
         ? parte1.slice(posicaoAtualParte1)
         : parte2.slice(posicaoAtualParte2))
 }
-console.log(mergeSort(listaLivros));
+console.log(mergeSort(listaLivros));    
